@@ -1,0 +1,186 @@
+{
+  "todas": [
+    {
+      "id": 1,
+      "title": "Inception",
+      "year": 2010,
+      "rating": 8.8,
+      "duration": 148,
+      "genres": ["Action", "Sci-Fi", "Thriller"],
+      "poster": "https://image.tmdb.org/t/p/w500/qmDpIHrmpJINaRKAfWQfftjCdyi.jpg",
+      "description": "A thief who steals corporate secrets through dream-sharing technology is given a chance to erase his criminal record.",
+      "cast": ["Leonardo DiCaprio", "Joseph Gordon-Levitt", "Elliot Page"]
+    },
+    {
+      "id": 2,
+      "title": "Interstellar",
+      "year": 2014,
+      "rating": 8.6,
+      "duration": 169,
+      "genres": ["Adventure", "Drama", "Sci-Fi"],
+      "poster": "https://image.tmdb.org/t/p/w500/rAiYTfKGqDCRIIqo664sY9XZIvQ.jpg",
+      "description": "A team of explorers travel through a wormhole to find a new home for humanity.",
+      "cast": ["Matthew McConaughey", "Anne Hathaway", "Jessica Chastain"]
+    },
+    {
+      "id": 3,
+      "title": "The Dark Knight",
+      "year": 2008,
+      "rating": 9.0,
+      "duration": 152,
+      "genres": ["Action", "Crime", "Drama"],
+      "poster": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+      "description": "Batman sets out to dismantle the remaining criminal organizations with the help of Lt. Jim Gordon and DA Harvey Dent.",
+      "cast": ["Christian Bale", "Heath Ledger", "Aaron Eckhart"]
+    },
+    {
+      "id": 4,
+      "title": "Spider-Man: Into the Spider-Verse",
+      "year": 2018,
+      "rating": 8.4,
+      "duration": 117,
+      "genres": ["Animation", "Action", "Adventure"],
+      "poster": "https://image.tmdb.org/t/p/w500/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
+      "description": "Teen Miles Morales becomes Spider-Man and joins versions of himself from other dimensions.",
+      "cast": ["Shameik Moore", "Jake Johnson", "Hailee Steinfeld"]
+    },
+    {
+      "id": 5,
+      "title": "Pulp Fiction",
+      "year": 1994,
+      "rating": 8.9,
+      "duration": 154,
+      "genres": ["Crime", "Drama"],
+      "poster": "https://image.tmdb.org/t/p/w500/plnlrtBUULT0rh3Xsjmpubiso3L.jpg",
+      "description": "The lives of two mob hitmen, a boxer, a gangster's wife, and a diner bandit intertwine.",
+      "cast": ["John Travolta", "Samuel L. Jackson", "Uma Thurman"]
+    },
+    {
+      "id": 6,
+      "title": "Avatar",
+      "year": 2009,
+      "rating": 7.8,
+      "duration": 162,
+      "genres": ["Action", "Adventure", "Fantasy"],
+      "poster": "https://image.tmdb.org/t/p/w500/kyeqWdyUXW608qlYkRqosgbbJyK.jpg",
+      "description": "A paraplegic Marine dispatched to the moon Pandora becomes torn between following orders and protecting a new world.",
+      "cast": ["Sam Worthington", "Zoe Saldaña", "Sigourney Weaver"]
+    },
+    {
+      "id": 7,
+      "title": "Shrek 2",
+      "year": 2004,
+      "rating": 7.2,
+      "duration": 93,
+      "genres": ["Animation", "Comedy", "Adventure"],
+      "poster": "https://image.tmdb.org/t/p/w500/2yYP0PQjG8zVqturh1BAqu2Tixl.jpg",
+      "description": "Shrek and Fiona visit the kingdom of Far Far Away and face new challenges.",
+      "cast": ["Mike Myers", "Eddie Murphy", "Cameron Diaz"]
+    },
+    {
+      "id": 8,
+      "title": "Fight Club",
+      "year": 1999,
+      "rating": 8.8,
+      "duration": 139,
+      "genres": ["Drama"],
+      "poster": "https://image.tmdb.org/t/p/w500/bptfVGEQuv6vDTIMVCHjJ9Dz8PX.jpg",
+      "description": "An office worker and a soap maker create an underground fight club that grows into something bigger.",
+      "cast": ["Brad Pitt", "Edward Norton", "Helena Bonham Carter"]
+    },
+    {
+      "id": 9,
+      "title": "The Matrix",
+      "year": 1999,
+      "rating": 8.7,
+      "duration": 136,
+      "genres": ["Action", "Sci-Fi"],
+      "poster": "https://image.tmdb.org/t/p/w500/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg",
+      "description": "A hacker discovers that his world is a simulated reality.",
+      "cast": ["Keanu Reeves", "Laurence Fishburne", "Carrie-Anne Moss"]
+    },
+    {
+      "id": 10,
+      "title": "Whiplash",
+      "year": 2014,
+      "rating": 8.5,
+      "duration": 106,
+      "genres": ["Drama", "Music"],
+      "poster": "https://image.tmdb.org/t/p/w500/oPxnRhyAIzJKGUEdSiwTJQBa3NM.jpg",
+      "description": "A young drummer enrolls at a music conservatory and is pushed to his limits by an abusive instructor.",
+      "cast": ["Miles Teller", "J.K. Simmons", "Paul Reiser"]
+    }
+  ],
+  "cartelera": [
+    {
+      "id": 11,
+      "title": "Dune: Part Two",
+      "year": 2024,
+      "rating": 8.9,
+      "duration": 166,
+      "genres": ["Sci-Fi", "Adventure"],
+      "poster": "https://image.tmdb.org/t/p/w500/8b8R8l88QavkN3JNBWnIci8VmWr.jpg",
+      "description": "Paul Atreides unites with the Fremen to seek revenge against the conspirators who destroyed his family.",
+      "cast": ["Timothée Chalamet", "Zendaya", "Rebecca Ferguson"]
+    },
+    {
+      "id": 12,
+      "title": "Deadpool & Wolverine",
+      "year": 2024,
+      "rating": 7.7,
+      "duration": 128,
+      "genres": ["Action", "Comedy"],
+      "poster": "https://image.tmdb.org/t/p/w500/1pD0t0tCEgqHcG5iDRwOuHbVJTG.jpg",
+      "description": "Deadpool teams up with Wolverine in a chaotic universe-saving mission.",
+      "cast": ["Ryan Reynolds", "Hugh Jackman", "Emma Corrin"]
+    }
+  ],
+  "proximamente": [
+    {
+      "id": 201,
+      "title": "Avatar 3",
+      "year": 2025,
+      "rating": null,
+      "duration": null,
+      "genres": ["Sci-Fi", "Adventure"],
+      "poster": "https://image.tmdb.org/t/p/w500/8P1WIk5Fq7RVFkWDXLIkSxRkTGv.jpg",
+      "description": "La tercera entrega de Avatar continúa la historia en Pandora.",
+      "cast": ["Sam Worthington", "Zoe Saldaña"]
+    },
+    {
+      "id": 202,
+      "title": "How To Train Your Dragon (Live Action)",
+      "year": 2025,
+      "rating": null,
+      "duration": null,
+      "genres": ["Fantasy", "Adventure"],
+      "poster": "https://image.tmdb.org/t/p/w500/aHob8ZrvkYyUfX2KF1be9JYADc7.jpg",
+      "description": "Live-action remake del clásico animado sobre un joven vikingo y su dragón.",
+      "cast": []
+    }
+  ],
+  "populares": [
+    {
+      "id": 301,
+      "title": "The Shawshank Redemption",
+      "year": 1994,
+      "rating": 9.3,
+      "duration": 142,
+      "genres": ["Drama"],
+      "poster": "https://image.tmdb.org/t/p/w500/q6y0Go1tsGEsmtFryDOJo3dEmqu.jpg",
+      "description": "Dos hombres forjan una amistad en la cárcel mientras planean escapar.",
+      "cast": ["Tim Robbins", "Morgan Freeman"]
+    },
+    {
+      "id": 302,
+      "title": "Forrest Gump",
+      "year": 1994,
+      "rating": 8.8,
+      "duration": 142,
+      "genres": ["Drama", "Romance"],
+      "poster": "https://image.tmdb.org/t/p/w500/saHP97rTPS5eLmrLQEcANmKrsFl.jpg",
+      "description": "La vida extraordinaria de un hombre simple con un gran corazón.",
+      "cast": ["Tom Hanks", "Robin Wright"]
+    }
+  ]
+}
